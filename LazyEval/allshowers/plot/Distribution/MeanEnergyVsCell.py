@@ -16,7 +16,7 @@ def get_plot_data_per_shower(shower,
                                                random_shift,
                                                detector_config)
     
-    energy_per_cell = shower.points[:,:,-1]
+    energy_per_cell = shower.points[:,:,3]
 
     energy_per_cell = energy_per_cell * 1e3 # Scaling it to MeV
 
