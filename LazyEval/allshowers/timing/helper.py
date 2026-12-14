@@ -66,4 +66,4 @@ def get_current_time(device = torch.device("cpu")):
 def cuda_synchronize(device = torch.device("cpu")):
 
     if device.type == "cuda":
-        torch.cuda.synchronize()
+        torch.cuda.synchronize(device)
